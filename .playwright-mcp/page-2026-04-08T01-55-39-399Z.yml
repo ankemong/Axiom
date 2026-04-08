@@ -1,0 +1,14 @@
+- generic [ref=e3]:
+  - generic [ref=e4]: "[plugin:vite:esbuild] Transform failed with 1 error: E:/Axiom/src/lib/utils.ts:79:59: ERROR: Expected \">\" but found \"{\""
+  - generic [ref=e5]: E:/Axiom/src/lib/utils.ts:79:59
+  - generic [ref=e6]: "Expected \">\" but found \"{\" 77 | 78 | // 图标导出 - 使用 lucide-react 替代 @opal/icons 79 | export const SvgFileText = (props: IconProps) => <FileText {...props} />; | ^ 80 | export const SvgFileCode = (props: IconProps) => <FileCode {...props} />; 81 | export const SvgImage = (props: IconProps) => <ImageIcon {...props} />;"
+  - generic [ref=e7]: at failureErrorWithLog (E:\Axiom\node_modules\esbuild\lib\main.js:1467:15) at E:\Axiom\node_modules\esbuild\lib\main.js:736:50 at responseCallbacks.<computed> (E:\Axiom\node_modules\esbuild\lib\main.js:603:9) at handleIncomingPacket (E:\Axiom\node_modules\esbuild\lib\main.js:658:12) at Socket.readFromStdout (E:\Axiom\node_modules\esbuild\lib\main.js:581:7) at Socket.emit (node:events:519:28) at addChunk (node:internal/streams/readable:561:12) at readableAddChunkPushByteMode (node:internal/streams/readable:512:3) at Readable.push (node:internal/streams/readable:392:5) at Pipe.onStreamRead (node:internal/stream_base_commons:189:23
+  - generic [ref=e8]:
+    - text: Click outside, press Esc key, or fix the code to dismiss.
+    - text: You can also disable this overlay by setting
+    - code [ref=e9]: server.hmr.overlay
+    - text: to
+    - code [ref=e10]: "false"
+    - text: in
+    - code [ref=e11]: vite.config.ts
+    - text: .

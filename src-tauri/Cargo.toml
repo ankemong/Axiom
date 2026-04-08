@@ -1,0 +1,61 @@
+[package]
+name = "axiom"
+version = "0.1.0"
+description = "A local-first desktop AI coding assistant"
+authors = ["Axiom Team"]
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "axiom_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "axiom"
+path = "src/main.rs"
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+thiserror = "1"
+tokio = { version = "1", features = ["full"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+portable-pty = "0.8"
+log = "0.4"
+env_logger = "0.11"
+async-trait = "0.1"
+futures = "0.3"
+dirs = "5"
+uuid = { version = "1", features = ["v4", "serde"] }
+once_cell = "1.19"
+chrono = { version = "0.4", features = ["serde"] }
+keyring = { version = "3", features = ["apple-native", "windows-native", "linux-native"] }
+
+# Model providers
+reqwest = { version = "0.12", features = ["json", "stream"] }
+
+# Path handling
+path-clean = "1"
+shell-words = "1"
+
+# Mobile preview
+qrcode = "0.14"
+image = "0.25"
+base64 = "0.22"
+regex = "1"
+
+# File watching
+notify = "6"
+
+# Git operations
+git2 = "0.20"
+
+[dev-dependencies]
+tempfile = "3"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://raw.githubusercontent.com/nicklasxyz/tauri-plugin-schema/main/schemas/tauri.conf.json",
+  "productName": "Axiom",
+  "version": "0.1.0",
+  "identifier": "com.axiom.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "title": "Axiom",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 800,
+        "minHeight": 600,
+        "resizable": true,
+        "fullscreen": false,
+        "decorations": false,
+        "transparent": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["msi", "nsis"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "certificateThumbprint": null,
+      "digestAlgorithm": "sha256",
+      "timestampUrl": "",
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "installMode": "perMachine",
+        "languages": ["English", "SimpChinese"]
+      }
+    },
+    "publisher": "Axiom Team",
+    "copyright": "Copyright © 2026 Axiom Team",
+    "category": "DeveloperTool",
+    "shortDescription": "A local-first desktop AI coding assistant",
+    "longDescription": "Axiom is a desktop application that brings the power of AI coding assistants to your local machine. Built with Tauri, React, and Rust, it provides a secure, fast, and private coding experience.",
+    "homepage": "https://github.com/your-org/axiom",
+    "licenseFile": "../LICENSE",
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "",
+      "endpoints": ["https://github.com/your-org/axiom/releases/latest/download/latest.json"],
+      "dialog": true
+    }
+  }
+}

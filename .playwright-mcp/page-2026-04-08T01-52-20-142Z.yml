@@ -1,0 +1,27 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - button "Toggle menu" [ref=e7]:
+        - img [ref=e9]
+    - generic [ref=e13]:
+      - navigation "Projects and sessions" [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - button "Open project" [ref=e20]:
+              - img [ref=e22]
+            - generic [ref=e24]:
+              - button "Settings" [ref=e26]:
+                - img [ref=e28]
+              - button "Help" [ref=e32]:
+                - img [ref=e34]
+          - generic [ref=e39]:
+            - generic [ref=e40]:
+              - generic [ref=e41]: No projects open
+              - generic [ref=e42]: Open a project to get started
+            - button "Open project" [ref=e43]:
+              - img [ref=e45]
+              - text: Open project
+      - main [ref=e48]
+  - generic:
+    - region "Notifications (alt+T)":
+      - list
