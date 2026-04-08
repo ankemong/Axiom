@@ -67,6 +67,41 @@ export default {
         'surface-elevated': 'var(--surface-elevated, #ffffff)',
         'surface-overlay': 'var(--surface-overlay, #fafafa)',
 
+        /* Action colors */
+        'action-link-01': 'var(--action-link-01, #e7effc)',
+        'action-link-02': 'var(--action-link-02, #cddfff)',
+        'action-link-03': 'var(--action-link-03, #9bbeff)',
+        'action-link-04': 'var(--action-link-04, #508afb)',
+        'action-link-05': 'var(--action-link-05, #286df8)',
+        'action-link-06': 'var(--action-link-06, #3363c3)',
+        'action-danger-01': 'var(--action-danger-01, #fceae7)',
+        'action-danger-02': 'var(--action-danger-02, #fed2cc)',
+        'action-danger-03': 'var(--action-danger-03, #f8a59b)',
+        'action-danger-04': 'var(--action-danger-04, #e8594e)',
+        'action-danger-05': 'var(--action-danger-05, #dc2626)',
+        'action-danger-06': 'var(--action-danger-06, #b02b27)',
+
+        /* Status colors */
+        'status-success-01': 'var(--status-success-01, #e6f2e7)',
+        'status-success-02': 'var(--status-success-02, #c9e8cc)',
+        'status-success-05': 'var(--status-success-05, #00a43f)',
+        'status-info-01': 'var(--status-info-01, #e7effc)',
+        'status-info-02': 'var(--status-info-02, #cddfff)',
+        'status-info-05': 'var(--status-info-05, #286df8)',
+        'status-warning-01': 'var(--status-warning-01, #fbeae4)',
+        'status-warning-02': 'var(--status-warning-02, #fcd4c5)',
+        'status-warning-05': 'var(--status-warning-05, #ec5b13)',
+        'status-error-01': 'var(--status-error-01, #fceae7)',
+        'status-error-02': 'var(--status-error-02, #fed2cc)',
+        'status-error-05': 'var(--status-error-05, #dc2626)',
+
+        /* Stroke colors */
+        'stroke-action-link-05': 'var(--action-link-05, #286df8)',
+        'stroke-status-error-05': 'var(--status-error-05, #dc2626)',
+        'stroke-text-01': 'var(--text-01, #000000)',
+        'stroke-text-02': 'var(--text-02, #333333)',
+        'stroke-text-03': 'var(--text-03, #666666)',
+
         /* Common Onyx color mappings */
         'grey-00': '#ffffff',
         'grey-02': '#fafafa',

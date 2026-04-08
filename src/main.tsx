@@ -2,7 +2,7 @@
 // 导入全局样式
 import './app/globals.css'
 
-// 导入 Onyx 应用
-import { OnyxApp } from './App'
+// 导入 Axiom 应用
+import { AxiomApp } from './App'
 
-export { OnyxApp }
+export { AxiomApp }
