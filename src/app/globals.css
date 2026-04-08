@@ -29,18 +29,64 @@
 @tailwind utilities;
 
 @layer base {
-  /* BORDER RADII */
   :root {
+    /* Axiom/Shadcn UI Theme Variables - Dark Theme (Default) */
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+
+    /* Surface colors */
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Primary - Pure white */
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 10% 3.9%;
+
+    /* Secondary - Elevated surfaces */
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Muted */
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+
+    /* Accent */
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+
+    /* Destructive */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Borders and inputs */
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+
+    /* Radius system */
+    --radius: 0.75rem;
+
+    /* Layout components */
+    --titlebar: 240 10% 3.9%;
+    --titlebar-foreground: 0 0% 98%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+    --shadow: 0 1px 3px 0 rgb(0 0 0 / 0.5), 0 1px 2px -1px rgb(0 0 0 / 0.5);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.5), 0 2px 4px -2px rgb(0 0 0 / 0.5);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
+
+    /* BORDER RADII */
     --border-radius-02: 0.125rem;
     --border-radius-04: 0.25rem;
     --border-radius-08: 0.5rem;
     --border-radius-12: 0.75rem;
     --border-radius-16: 1rem;
     --border-radius-full: 64rem;
-  }
 
-  /* BACKDROP BLUR */
-  :root {
+    /* BACKDROP BLUR */
     --backdrop-blur-01: 2px;
     --backdrop-blur-02: 1px;
     --backdrop-blur-03: 1px;
